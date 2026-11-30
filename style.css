@@ -184,3 +184,106 @@ td button:hover {
     background: #fff;
     cursor: pointer;
 }
+body.dark-mode {
+    background-color: #1e293b;
+    color: #f8fafc;
+}
+
+body.dark-mode table {
+    border-color: #475569;
+}
+body.dark-mode main {
+    background-color: #334155;
+    box-shadow: none;
+}
+
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #fecdd3;
+}
+
+body.dark-mode td {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+body.dark-mode tr:nth-child(even) td {
+    background-color: #2b3a4f;
+}
+.zostavy {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.zostava {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    text-align: left;
+    padding: 14px 16px;
+    background: #fff;
+    color: var(--text);
+    border: 2px solid var(--border-soft);
+    border-radius: 12px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.zostava:hover {
+    border-color: var(--accent);
+}
+
+.zostava.aktivna {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent-dark);
+}
+
+.zostava .cislo {
+    font-size: 12px;
+    font-weight: bold;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.zostava.aktivna .cislo {
+    color: #fff;
+}
+
+.zostava .nazov {
+    font-weight: bold;
+}
+
+.zostava .popis {
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+.info {
+    padding: 10px 14px;
+    background: var(--row-alt);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+}
+
+.tabulka-obal {
+    overflow-x: auto;
+}
+
+body.dark-mode .zostava {
+    background: #1e293b;
+    color: #f8fafc;
+}
+body.dark-mode .info {
+    background-color: #334155;
+    color: #f8fafc;
+    border-left-color: #e11d48;
+}
+body.dark-mode .zostava.aktivna {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent-dark);
+}

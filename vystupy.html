@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>Databazove vystupy</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="vystupy.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Manazerske a zapoctove vystupy (SQL)</h1>
+
+        <section id="vystupyTlacidla" class="zostavy">
+            <button type="button" class="zostava" data-typ="lacne-dostupne" data-nazov="1. Dostupne lacne knihy">
+                <span class="cislo">Zostava 1</span>
+                <span class="nazov">Dostupne lacne knihy</span>
+                <span class="popis">AND + ORDER BY</span>
+            </button>
+            <button type="button" class="zostava" data-typ="tolkien-herbert" data-nazov="2. Tolkien / Herbert po 1950">
+                <span class="cislo">Zostava 2</span>
+                <span class="nazov">Tolkien / Herbert po 1950</span>
+                <span class="popis">OR + AND so zatvorkami</span>
+            </button>
+            <button type="button" class="zostava" data-typ="scifi-fantasy-obdobie" data-nazov="3. Sci-Fi a Fantasy 1935-1985">
+                <span class="cislo">Zostava 3</span>
+                <span class="nazov">Sci-Fi a Fantasy 1935-1985</span>
+                <span class="popis">IN + BETWEEN + viacuroven ORDER BY</span>
+            </button>
+            <button type="button" class="zostava" data-typ="rizikove-vypozicky" data-nazov="4. Rizikove vypozicky">
+                <span class="cislo">Zostava 4</span>
+                <span class="nazov">Rizikove vypozicky</span>
+                <span class="popis">IS NULL + datum</span>
+            </button>
+            <button type="button" class="zostava" data-typ="moje-vypozicky" data-nazov="5. Moje vypozicky">
+                <span class="cislo">Zostava 5</span>
+                <span class="nazov">Moje vypozicky</span>
+                <span class="popis">JOIN + cookie</span>
+            </button>
+        </section>
+
+        <p id="vystupInfo" class="info">Vyberte niektoru zo zostav vyssie.</p>
+
+        <div class="tabulka-obal">
+            <table border="1" cellpadding="8" id="vystupTabulka">
+                <thead id="vystupHead"></thead>
+                <tbody id="vystupBody"></tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

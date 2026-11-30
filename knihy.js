@@ -42,7 +42,22 @@ function nacitajKnihy() {
                 tlacidloUpravit.textContent = "Upraviť";
                 tlacidloUpravit.onclick = () => upravitKnihu(kniha);
 
-                bunkaAkcia.append(tlacidloVymazat, tlacidloCena, tlacidloUpravit);
+                const tlacidloPozicat = document.createElement("button");
+                tlacidloPozicat.textContent = "Pozičať";
+                tlacidloPozicat.onclick = () => {
+                    fetch("/api/vypozicky", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ kniha_id: kniha.id })
+                    })
+                    .then(async res => {
+                        const msg = await res.text();
+                        alert(msg);
+                        if (res.ok) nacitajKnihy();
+                    });
+                };
+
+                bunkaAkcia.append(tlacidloVymazat, tlacidloCena, tlacidloUpravit, tlacidloPozicat);
                 riadok.appendChild(bunkaAkcia);
 
                 zoznam.appendChild(riadok);
